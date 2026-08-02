@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ojetola Sodeeq Rhamadan — Web Designer & Frontend Developer with 2 years of experience building responsive, modern websites." />
+    <title>Ojetola Sodeeq Rhamadan | Web Designer & Frontend Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader" aria-hidden="true">
+      <div class="loader__spinner"></div>
+      <p class="loader__text">OSR</p>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="scroll-progress" class="scroll-progress"></div>
+
+    <!-- Navigation -->
+    <header id="navbar" class="navbar">
+      <nav class="nav container" aria-label="Primary">
+        <a href="#home" class="nav__logo"><img src="./images/WhatsApp Image 2026-08-02 at 1.06.57 AM (1).jpeg" alt="logoo"></a>
+        <ul id="nav-menu" class="nav__menu" role="list">
+          <li><a href="#home" class="nav__link">Home</a></li>
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#services" class="nav__link">Services</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#experience" class="nav__link">Experience</a></li>
+          <li><a href="#testimonials" class="nav__link">Testimonials</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark and light theme" title="Toggle theme">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+          <button id="hamburger" class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section id="home" class="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <span class="blob blob--1"></span>
+          <span class="blob blob--2"></span>
+          <span class="blob blob--3"></span>
+        </div>
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <p class="hero__greet">Hello, I'm</p>
+            <h1 class="hero__name">Ojetola Sodeeq Rhamadan</h1>
+            <h2 class="hero__title"><span id="typed"></span><span class="cursor">|</span></h2>
+            <p class="hero__intro">A passionate Web Designer and Frontend Developer with 2 years of experience crafting responsive, user-friendly, and modern websites that help businesses grow online.</p>
+            <div class="hero__cta">
+              <a href="/assets/cv.pdf" download class="btn btn--primary">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                Download CV
+              </a>
+              <a href="#contact" class="btn btn--ghost">Hire Me</a>
+            </div>
+            <ul class="hero__socials" role="list">
+              <li><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.42.36.79 1.08.79 2.18v3.23c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg></a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+              <li><a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.9 5.5h2.5L16 11.8 22.5 21h-5.1l-4-5.2L8.5 21H6l6-6.8L5.5 5.5h5.2l3.6 4.8 4-4.8zm-.9 13.8h1.4L9.1 7H7.6l10.4 12.3z"/></svg></a></li>
+              <li><a href="https://wa.me/+234 8104943092" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.49 0 12.05 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.49 8.41c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.69-1.45L.06 24zM6.6 20.13c1.68.99 3.28 1.59 5.45 1.59 5.45 0 9.9-4.43 9.9-9.88 0-5.45-4.43-9.88-9.88-9.88-5.45 0-9.88 4.43-9.88 9.88 0 2.28.67 3.98 1.79 5.76l-.99 3.62 3.61-.99zM17.5 14.6c-.07-.12-.27-.2-.56-.34-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01s-.52.07-.8.37c-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41z"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="hero__photo reveal">
+            <div class="hero__photo-frame">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.54 PM.jpeg" alt="Portrait of Ojetola Sodeeq Rhamadan" loading="eager" />
+            </div>
+            <div class="hero__badge hero__badge--exp">
+              <strong>2+</strong><span>Years Experience</span>
+            </div>
+            <div class="hero__badge hero__badge--proj">
+              <strong>40+</strong><span>Projects Done</span>
+            </div>
+          </div>
+        </div>
+        <a href="#about" class="hero__scroll" aria-label="Scroll to about">
+          <span></span>
+        </a>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about">
+        <div class="container about__inner">
+          <div class="about__photo reveal">
+            <img src="./images/WhatsApp Image 2026-08-01 at 12.32.15 PM.jpeg" alt="Ojetola Sodeeq Rhamadan working" loading="lazy" />
+          </div>
+          <div class="about__content reveal">
+            <span class="section__eyebrow">About Me</span>
+            <h2 class="section__title">Designing & Building the Web with Passion</h2>
+            <p class="about__bio">I'm Ojetola Sodeeq Rhamadan, a Web Designer and Frontend Developer with 2 years of hands-on experience creating responsive, user-friendly, and visually appealing websites. I specialize in turning ideas into clean, modern interfaces that deliver great user experiences across all devices.</p>
+            <p class="about__bio">From restaurant and furniture websites to e-commerce stores and school portals, I enjoy building products that are both beautiful and functional. I care deeply about performance, accessibility, and writing clean, maintainable code.</p>
+            <div class="about__stats">
+              <div class="stat"><strong data-count="2">0</strong><span>Years Experience</span></div>
+              <div class="stat"><strong data-count="10">0</strong><span>Completed Projects</span></div>
+              <div class="stat"><strong data-count="5">0</strong><span>Happy Clients</span></div>
+              <div class="stat"><strong data-count="nil">0</strong><span>Awards Won</span></div>
+            </div>
+            <div class="about__skills">
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">React.js</span>
+              <span class="chip">Responsive Design</span>
+              <span class="chip">UI/UX</span>
+              <span class="chip">Supabase</span>
+              <span class="chip">Git & GitHub</span>
+            </div>
+            <a href="#contact" class="btn btn--primary">Let's Work Together</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section skills">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">My Skills</span>
+            <h2 class="section__title">Technologies I Work With</h2>
+            <p class="section__sub">A blend of design sensibility and development tools I use to bring ideas to life.</p>
+          </div>
+          <div class="skills__grid">
+            <div class="skill reveal" data-level="95"><div class="skill__top"><span>HTML5</span><span class="skill__pct">95%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="92"><div class="skill__top"><span>CSS3</span><span class="skill__pct">92%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="85"><div class="skill__top"><span>JavaScript</span><span class="skill__pct">85%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="90"><div class="skill__top"><span>Responsive Design</span><span class="skill__pct">90%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="80"><div class="skill__top"><span>React.js</span><span class="skill__pct">80%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="83"><div class="skill__top"><span>Git & GitHub</span><span class="skill__pct">83%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="78"><div class="skill__top"><span>UI/UX Design</span><span class="skill__pct">78%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+            <div class="skill reveal" data-level="72"><div class="skill__top"><span>Supabase</span><span class="skill__pct">72%</span></div><div class="skill__bar"><div class="skill__fill"></div></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section id="services" class="section services">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Services</span>
+            <h2 class="section__title">What I Can Do For You</h2>
+            <p class="section__sub">End-to-end web services — from first sketch to launch and maintenance.</p>
+          </div>
+          <div class="services__grid">
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg></div>
+              <h3>Website Design</h3>
+              <p>Modern, clean, and conversion-focused designs tailored to your brand and audience.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+              <h3>Frontend Development</h3>
+              <p>Pixel-perfect, accessible interfaces built with HTML, CSS, JavaScript, and React.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+              <h3>Responsive Web Design</h3>
+              <p>Seamless experiences across mobile, tablet, laptop, and desktop screens.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+              <h3>Landing Pages</h3>
+              <p>High-converting landing pages that capture attention and drive action.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <h3>Portfolio Websites</h3>
+              <p>Personal portfolios that showcase your work and land you opportunities.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M3 11v8a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8"/><path d="M9 15h6"/></svg></div>
+              <h3>Restaurant Websites</h3>
+              <p>Appetizing websites with menus, reservations, and online ordering support.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+              <h3>Furniture Websites</h3>
+              <p>Elegant catalogs and showrooms with product galleries and filters.</p>
+            </article>
+            <article class="service-card reveal">
+              <div class="service-card__icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+              <h3>Website Maintenance</h3>
+              <p>Ongoing updates, security, and performance tuning to keep your site healthy.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section projects">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Portfolio</span>
+            <h2 class="section__title">Featured Projects</h2>
+            <p class="section__sub">A selection of websites I've designed and built across different industries.</p>
+          </div>
+          <div class="projects__filters reveal" id="project-filters" role="group" aria-label="Project filters">
+            <button class="filter-btn is-active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="html">HTML</button>
+            <button class="filter-btn" data-filter="css">CSS</button>
+            <button class="filter-btn" data-filter="javascript">JavaScript</button>
+            <button class="filter-btn" data-filter="react">React</button>
+          </div>
+          <div class="projects__grid" id="projects-grid">
+            <article class="project-card reveal" data-tags="html,css,javascript">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/32568165/pexels-photo-32568165.jpeg?auto=compress&cs=tinysrgb&h=500&w=700" alt="RestaurantPro project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">JavaScript</span><h3>RestaurantPro</h3><p>A full-featured restaurant website with online menu, table reservations, and reviews.</p><div class="project-card__tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+            </article>
+            <article class="project-card reveal" data-tags="html,css">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/7535062/pexels-photo-7535062.jpeg?auto=compress&cs=tinysrgb&h=500&w=700" alt="Furniture website project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">CSS</span><h3>Furniture Website</h3><p>An elegant furniture showroom with product galleries, filters, and a cart.</p><div class="project-card__tech"><span>HTML</span><span>CSS</span></div></div>
+            </article>
+            <article class="project-card reveal" data-tags="react,javascript">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/34577/pexels-photo.jpg?auto=compress&cs=tinysrgb&h=500&w=700" alt="E-commerce store project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">React</span><h3>E-commerce Store</h3><p>A modern store with product search, cart, checkout flow, and order history.</p><div class="project-card__tech"><span>React</span><span>JavaScript</span><span>Supabase</span></div></div>
+            </article>
+            <article class="project-card reveal" data-tags="html,css,javascript">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/37898351/pexels-photo-37898351.jpeg?auto=compress&cs=tinysrgb&h=500&w=700" alt="School portal project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">JavaScript</span><h3>School Portal</h3><p>A student portal with results, attendance, announcements, and staff login.</p><div class="project-card__tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+            </article>
+            <article class="project-card reveal" data-tags="html,css">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/946310/pexels-photo-946310.jpeg?auto=compress&cs=tinysrgb&h=500&w=700" alt="Business website project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">HTML</span><h3>Business Website</h3><p>A corporate business site with services, team, blog, and contact sections.</p><div class="project-card__tech"><span>HTML</span><span>CSS</span></div></div>
+            </article>
+            <article class="project-card reveal" data-tags="react,javascript,css">
+              <div class="project-card__img"><img src="https://images.pexels.com/photos/34803986/pexels-photo-34803986.jpeg?auto=compress&cs=tinysrgb&h=500&w=700" alt="Personal portfolio project" loading="lazy" /><div class="project-card__overlay"><a href="#" class="btn btn--ghost btn--sm">Live Demo</a><a href="#" class="btn btn--primary btn--sm">GitHub</a></div></div>
+              <div class="project-card__body"><span class="project-card__tag">React</span><h3>Personal Portfolio</h3><p>A sleek developer portfolio with dark mode, animations, and a blog.</p><div class="project-card__tech"><span>React</span><span>CSS</span><span>JavaScript</span></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section id="gallery" class="section gallery">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Gallery</span>
+            <h2 class="section__title">A Glimpse of My Work</h2>
+            <p class="section__sub">Snapshots from projects, design sessions, and creative workspaces.</p>
+          </div>
+          <div class="gallery__grid" id="gallery-grid">
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/326514/pexels-photo-326514.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.13 PM.jpeg" alt="Web design workspace" loading="lazy" />
+              <figcaption>Web Design</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/38639/mockup-psd-ipad-iphone-38639.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.14 PM.jpeg" alt="Mobile and tablet mockup" loading="lazy" />
+              <figcaption>Responsive Mockups</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/4126724/pexels-photo-4126724.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.15 PM (1).jpeg" alt="Creative workspace with coffee" loading="lazy" />
+              <figcaption>Creative Process</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/10020092/pexels-photo-10020092.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.15 PM.jpeg" alt="Analytics dashboard" loading="lazy" />
+              <figcaption>Dashboard Design</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 12.32.54 PM.jpeg" alt="Home office setup" loading="lazy" />
+              <figcaption>Dev Setup</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 2.24.38 PM.jpeg" alt="Home office setup" loading="lazy" />
+              <figcaption>Dev Setup</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 2.24.33 PM.jpeg" alt="Home office setup" loading="lazy" />
+              <figcaption>Dev Setup</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/245032/pexels-photo-245032.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 2.24.49 PM (1).jpeg" alt="Home office setup" loading="lazy" />
+              <figcaption>Dev Setup</figcaption>
+            </figure>
+            <figure class="gallery__item reveal" data-full="https://images.pexels.com/photos/7661410/pexels-photo-7661410.jpeg?auto=compress&cs=tinysrgb&h=900&w=1200">
+              <img src="./images/WhatsApp Image 2026-08-01 at 2.24.37 PM.jpeg" alt="Branding and typography" loading="lazy" />
+              <figcaption>Branding</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Experience -->
+      <section id="experience" class="section experience">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Experience</span>
+            <h2 class="section__title">My Career Journey</h2>
+            <p class="section__sub">Where I've been growing my skills and delivering value.</p>
+          </div>
+          <div class="timeline">
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__date">2024 — Present</span>
+                <h3>Frontend Web Developer</h3>
+                <h4>Freelance / Remote</h4>
+                <ul class="timeline__list">
+                  <li>Built responsive websites for clients across multiple industries.</li>
+                  <li>Developed modern user interfaces with HTML, CSS, JavaScript, and React.</li>
+                  <li>Improved website performance and Core Web Vitals for faster loading.</li>
+                  <li>Optimized user experience through accessibility and interaction design.</li>
+                  <li>Worked with modern frontend technologies and tools including Supabase.</li>
+                </ul>
+              </div>
+            </div>
+            <div class="timeline__item reveal">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <span class="timeline__date">2023 — 2024</span>
+                <h3>Junior Web Designer</h3>
+                <h4>Self-Employed / Contract</h4>
+                <ul class="timeline__list">
+                  <li>Designed UI mockups and landing pages for small businesses.</li>
+                  <li>Converted designs into clean, responsive HTML and CSS.</li>
+                  <li>Collaborated with clients to gather requirements and iterate on feedback.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Testimonials</span>
+            <h2 class="section__title">What Clients Say</h2>
+            <p class="section__sub">Feedback from people I've had the pleasure of working with.</p>
+          </div>
+          <div class="slider reveal" id="testimonial-slider">
+            <div class="slider__track" id="slider-track">
+              <figure class="testimonial-card">
+                <img src="https://images.pexels.com/photos/6102841/pexels-photo-6102841.jpeg?auto=compress&cs=tinysrgb&h=200&w=200" alt="Client David Okoye" loading="lazy" />
+                <blockquote>"Sodeeq delivered our restaurant website ahead of schedule. The design is stunning and reservations have doubled. Truly professional work."</blockquote>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <figcaption>David Okoye<span>Restaurant Owner</span></figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img src="https://images.pexels.com/photos/16869444/pexels-photo-16869444.jpeg?auto=compress&cs=tinysrgb&h=200&w=200" alt="Client Amara Johnson" loading="lazy" />
+                <blockquote>"Our furniture showroom online looks exactly like our physical store. Clean, elegant, and easy to browse. Highly recommend OSR."</blockquote>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <figcaption>Amara Johnson<span>Furniture Retailer</span></figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img src="https://images.pexels.com/photos/14950779/pexels-photo-14950779.jpeg?auto=compress&cs=tinysrgb&h=200&w=200" alt="Client Tunde Bello" loading="lazy" />
+                <blockquote>"The e-commerce store OSR built for us is fast and easy to manage. Sales went up within the first month. Great communication too."</blockquote>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <figcaption>Tunde Bello<span>Store Founder</span></figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img src="https://images.pexels.com/photos/35490803/pexels-photo-35490803.jpeg?auto=compress&cs=tinysrgb&h=200&w=200" alt="Client Mr. Adebayo" loading="lazy" />
+                <blockquote>"Our school portal is now simple for both staff and parents to use. Sodeeq understood our needs and delivered beyond expectations."</blockquote>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <figcaption>Mr. Adebayo<span>School Principal</span></figcaption>
+              </figure>
+              <figure class="testimonial-card">
+                <img src="https://images.pexels.com/photos/35681211/pexels-photo-35681211.jpeg?auto=compress&cs=tinysrgb&h=200&w=200" alt="Client Chinedu" loading="lazy" />
+                <blockquote>"Professional, responsive, and talented. My business website looks premium on every device. Will definitely work with OSR again."</blockquote>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">★★★★★</div>
+                <figcaption>Chinedu Okafor<span>Business Owner</span></figcaption>
+              </figure>
+            </div>
+            <div class="slider__controls">
+              <button id="slider-prev" class="slider__btn" aria-label="Previous testimonial">&#10094;</button>
+              <div class="slider__dots" id="slider-dots"></div>
+              <button id="slider-next" class="slider__btn" aria-label="Next testimonial">&#10095;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <div class="section__head reveal">
+            <span class="section__eyebrow">Contact</span>
+            <h2 class="section__title">Let's Build Something Together</h2>
+            <p class="section__sub">Have a project in mind? Send me a message and I'll get back to you within 24 hours.</p>
+          </div>
+          <div class="contact__inner">
+            <div class="contact__info reveal">
+              <a class="contact-item" href="mailto:sodeeqojetola270@example.com">
+                <span class="contact-item__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></span>
+                <span><strong>Email</strong>sodeeqrhamadan270@gmail.com</span>
+              </a>
+              <a class="contact-item" href="tel:+2348000000000">
+                <span class="contact-item__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+                <span><strong>Phone</strong>+234 8104943092</span>
+              </a>
+              <a class="contact-item" href="https://wa.me/+234 8104943092" target="_blank" rel="noopener">
+                <span class="contact-item__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.49 0 12.05 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.49 8.41c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.69-1.45L.06 24z"/></svg></span>
+                <span><strong>WhatsApp</strong>Chat with me</span>
+              </a>
+              <div class="contact-item">
+                <span class="contact-item__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <span><strong>Location</strong>Lagos, Nigeria</span>
+              </div>
+            </div>
+            <form class="contact__form reveal" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <input type="text" id="name" name="name" placeholder=" " required />
+                  <label for="name">Name</label>
+                  <small class="error" data-error-for="name"></small>
+                </div>
+                <div class="form-group">
+                  <input type="email" id="email" name="email" placeholder=" " required />
+                  <label for="email">Email</label>
+                  <small class="error" data-error-for="email"></small>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" name="subject" placeholder=" " required />
+                <label for="subject">Subject</label>
+                <small class="error" data-error-for="subject"></small>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                <label for="message">Message</label>
+                <small class="error" data-error-for="message"></small>
+              </div>
+              <button type="submit" class="btn btn--primary btn--block">Send Message</button>
+              <p class="form-success" id="form-success" hidden>Thank you! Your message has been sent successfully.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <a href="#home" class="nav__logo">OSR</a>
+          <p>Web Designer & Frontend Developer crafting responsive, modern, and user-friendly websites.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="footer__social">
+          <h4>Follow Me</h4>
+          <ul role="list">
+            <li><a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.79 1.2 1.79 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.75.41-1.27.74-1.56-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.42.36.79 1.08.79 2.18v3.23c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5z"/></svg></a></li>
+            <li><a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.22.79 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.9 5.5h2.5L16 11.8 22.5 21h-5.1l-4-5.2L8.5 21H6l6-6.8L5.5 5.5h5.2l3.6 4.8 4-4.8z"/></svg></a></li>
+            <li><a href="https://wa.me/2348000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M.06 24l1.68-6.13A11.86 11.86 0 0 1 .15 11.9C.15 5.34 5.49 0 12.05 0a11.82 11.82 0 0 1 8.41 3.49 11.82 11.82 0 0 1 3.49 8.41c0 6.56-5.34 11.9-11.9 11.9a11.9 11.9 0 0 1-5.69-1.45L.06 24z"/></svg></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Ojetola Sodeeq Rhamadan. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
