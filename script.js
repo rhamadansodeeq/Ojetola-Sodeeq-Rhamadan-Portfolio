@@ -262,61 +262,54 @@
     restartTimer();
   }
 
-  /* ---------- Contact form validation ---------- */
-  const form = document.getElementById("contact-form");
-  const successMsg = document.getElementById("form-success");
+  
+const form = document.getElementById("contact-form");
+const successMsg = document.getElementById("form-success");
+function setError(field, message) { field.classList.add("invalid");
+const err = form.querySelector('[data-error-for="' + field.id + '"]');
+if (err) err.textContent = message; } function clearError(field) { field.classList.remove("invalid");
+const err = form.querySelector('[data-error-for="' + field.id + '"]');
+if (err) err.textContent = ""; } function validateField(field) { const value = field.value.trim();
+if (!value) { setError(field, "This field is required."); return false; } 
+if (field.type === "email") { const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; if (!re.test(value)) 
+{ setError(field, "Please enter a valid email address."); return false; } } 
+if (field.id === "message" && value.length < 10) { setError(field, "Message must be at least 10 characters."); 
+return false; } clearError(field); return true; }
+ form.addEventListener("submit", function (e) { e.preventDefault();
+const fields = form.querySelectorAll("input, textarea"); 
+let valid = true; fields.forEach(function (field) 
+{ if (!validateField(field)) valid = false; });
+if (!valid) return;
 
-  function setError(field, message) {
-    field.classList.add("invalid");
-    const err = form.querySelector('[data-error-for="' + field.id + '"]');
-    if (err) err.textContent = message;
-  }
-  function clearError(field) {
-    field.classList.remove("invalid");
-    const err = form.querySelector('[data-error-for="' + field.id + '"]');
-    if (err) err.textContent = "";
-  }
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const subject = document.getElementById("subject").value.trim();
+  const message = document.getElementById("message").value.trim();
 
-  function validateField(field) {
-    const value = field.value.trim();
-    if (!value) {
-      setError(field, "This field is required.");
-      return false;
+  const text =
+    "Name: " + name + "\n" +
+    "Email: " + email + "\n" +
+    "Subject: " + subject + "\n\n" +
+    "Message:\n" + message;
+
+  window.open(
+    "https://wa.me/2348104943092?text=" + encodeURIComponent(text),
+    "_blank"
+  );
+
+  successMsg.hidden = false;
+  form.reset();
+
+  setTimeout(function () {
+    successMsg.hidden = true;
+  }, 4000);
+});
+form.querySelectorAll("input, textarea").forEach(function (field) {
+  field.addEventListener("input", function () {
+    if (field.classList.contains("invalid")) {
+      validateField(field);
     }
-    if (field.type === "email") {
-      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!re.test(value)) {
-        setError(field, "Please enter a valid email address.");
-        return false;
-      }
-    }
-    if (field.id === "message" && value.length < 10) {
-      setError(field, "Message must be at least 10 characters.");
-      return false;
-    }
-    clearError(field);
-    return true;
-  }
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    const fields = form.querySelectorAll("input, textarea");
-    let valid = true;
-    fields.forEach(function (field) {
-      if (!validateField(field)) valid = false;
-    });
-    if (!valid) return;
-
-    successMsg.hidden = false;
-    form.reset();
-    setTimeout(function () {
-      successMsg.hidden = true;
-    }, 4000);
   });
-
-  form.querySelectorAll("input, textarea").forEach(function (field) {
-    field.addEventListener("input", function () {
-      if (field.classList.contains("invalid")) validateField(field);
-    });
-  });
+});
 })();
+

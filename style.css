@@ -342,7 +342,7 @@ input, textarea { font-family: inherit; }
   transition: transform var(--transition), border-color var(--transition);
 }
 .contact-item:hover { transform: translateX(6px); border-color: var(--accent); }
-.contact-item__icon { width: 46px; height: 46px; flex-shrink: 0; border-radius: 12px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+.contact-item__icon { width: 46px; height: 46px; flex-shrink: 0; display: grid; place-items: center; color: var(--accent);  }
 .contact-item span { display: flex; flex-direction: column; }
 .contact-item strong { font-size: 0.95rem; }
 .contact-item span span { color: var(--text-soft); font-size: 0.9rem; }
